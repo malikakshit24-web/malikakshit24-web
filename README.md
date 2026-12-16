@@ -11,6 +11,15 @@ At Georgia State University I run production Oracle → OneLake ingestion on Mic
 
 **14 models · 51 data tests · a failing test skips everything downstream**
 
+**[Forecasting & Segmentation Analysis](https://github.com/malikakshit24-web/forecasting-segmentation)**: weekly revenue forecasting and customer segmentation on that lakehouse's Gold layer. statsmodels and scikit-learn models are tested against naive baselines with time-series cross-validation and a held-out peak season. k-means RFM segments are checked on held-out customers.
+`Python` `pandas` `scikit-learn` `statsmodels` `Matplotlib`
+
+| Result | |
+|---|---|
+| Held-out test MAPE, best model vs naive | **18.0%** vs 24.0% (25% lower error) |
+| Customer segments (k = 4), silhouette train / held-out | 0.369 / 0.364 |
+| Top segment: share of customers → share of revenue | 19% → **72%** |
+
 **[ClaimExtract](https://github.com/malikakshit24-web/claimextract)**: a document AI API that extracts, validates and routes healthcare claim data from PDFs and scans.
 `Python` `FastAPI` `Pydantic` `PostgreSQL` `Docker` `Claude vision` `GitHub Actions`
 
