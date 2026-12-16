@@ -1,6 +1,6 @@
 ## Hi, I'm Akshit Malik
 
-I build the data models, pipelines and CI/CD that turn messy operational data into metrics people can trust. **Data & Analytics Engineer** in Atlanta, GA.
+I build the data models, pipelines and CI/CD that turn messy operational data into metrics people can trust, and I add LLMs where an evaluation shows they beat the rules. **Data & Analytics Engineer** in Atlanta, GA.
 
 I run production Oracle → OneLake ingestion on Microsoft Fabric, designed the 12-fact, 8-dimension constellation schema beneath it, and ship daily Git-based CI/CD for 12+ Power BI semantic models that serve 5,000+ users at Georgia State University. That work is internal. The repositories here are personal projects built in the open.
 
@@ -20,13 +20,15 @@ I run production Oracle → OneLake ingestion on Microsoft Fabric, designed the 
 | Customer segments (k = 4), silhouette train / held-out | 0.369 / 0.364 |
 | Top segment: share of customers → share of revenue | 19% → **72%** |
 
-**[ClaimExtract](https://github.com/malikakshit24-web/claimextract)**: a document AI API that extracts, validates and routes healthcare claim data from PDFs and scans.
-`Python` `FastAPI` `Pydantic` `PostgreSQL` `Docker` `Claude vision` `GitHub Actions`
+**[ClaimExtract](https://github.com/malikakshit24-web/claimextract)**: a document AI API that extracts, validates and routes healthcare claim data from PDFs and scans. A vision LLM returns schema-checked structured output, code (not the model) re-checks every total and code, and anything uncertain goes to a human review queue. An evaluation harness compares it with an OCR + rules baseline and counts silent errors: wrong values that passed every check.
+`Python` `LLM` `Claude vision` `structured outputs` `evaluation` `FastAPI` `Pydantic` `PostgreSQL` `Docker`
 
-| On 100 noisy synthetic scans | OCR + rules | Vision model |
+| On 100 noisy synthetic scans | OCR + rules | Vision LLM |
 |---|---|---|
 | Documents extracted exactly | 2% | **98%** |
 | Documents sent to human review | 96% | **25%** |
+| Injected defects caught | 23 / 23 | 23 / 23 |
+| Silent errors (wrong value passed every check) | 3 | **1** |
 | Cost per document | $0 | $0.025 |
 
 ### Currently building
@@ -51,7 +53,8 @@ M.S. Information Systems · Microsoft Certified: Power BI Data Analyst Associate
 - **SQL & modeling:** Oracle SQL, PL/SQL, MySQL, MongoDB · star schema and fact constellation design · SCD · window functions
 - **Lakehouse & pipelines:** Microsoft Fabric (OneLake, Direct Lake, Data Factory) · Databricks · Delta Lake · dbt · medallion architecture · ETL/ELT
 - **Semantic layer & BI:** Power BI semantic models · DAX · Power Query (M) · RLS/RBAC · Power BI REST API
-- **Python & engineering:** pandas · NumPy · scikit-learn · FastAPI · Pydantic · Docker · REST APIs · LLM APIs and evaluation sets
+- **AI & ML:** LLM APIs (Claude, Azure OpenAI) · vision document extraction · structured outputs · evaluation sets and baselines · human-in-the-loop review · scikit-learn · statsmodels · forecasting and clustering
+- **Python & engineering:** pandas · NumPy · PySpark · FastAPI · Pydantic · Docker · REST APIs
 - **Delivery & quality:** Git-based CI/CD across Dev/QA/Prod · automated regression testing · freshness SLAs · reconciliation · column-level lineage
 
 ### Contact
