@@ -6,10 +6,10 @@ I run production Oracle → OneLake ingestion on Microsoft Fabric, designed the 
 
 ### Featured projects
 
-**[Revenue & Operations Lakehouse](https://github.com/malikakshit24-web/revenue-ops-lakehouse)**: a Bronze/Silver/Gold lakehouse in dbt that turns 1,067,371 raw retail transactions into a tested star schema and KPI tables. Profiling found overlapping source files and 11,812 duplicate rows; every cleaning rule is tested, and every Gold number reconciles to the layer below.
-`dbt` `Databricks` `Delta Lake` `DuckDB` `SQL` `GitHub Actions`
+**[Revenue & Operations Lakehouse](https://github.com/malikakshit24-web/revenue-ops-lakehouse)**: a Bronze/Silver/Gold lakehouse in dbt that turns 1,067,371 raw retail transactions into a tested star schema and KPI tables. Profiling found overlapping source files and 11,812 duplicate rows; every cleaning rule is tested, and every Gold number reconciles to the layer below. Runs as a scheduled Databricks job: PySpark Auto Loader lands raw files into Delta exactly once, then dbt builds and tests every layer.
+`PySpark` `Databricks` `Delta Lake` `dbt` `SQL` `DuckDB` `GitHub Actions`
 
-**14 models · 51 data tests · a failing test skips everything downstream**
+**14 models · 51 data tests · runs on Databricks and DuckDB with identical results · a failing test skips everything downstream**
 
 **[Forecasting & Segmentation Analysis](https://github.com/malikakshit24-web/forecasting-segmentation)**: weekly revenue forecasting and customer segmentation on that lakehouse's Gold layer. statsmodels and scikit-learn models are tested against naive baselines with time-series cross-validation and a held-out peak season. k-means RFM segments are checked on held-out customers.
 `Python` `pandas` `scikit-learn` `statsmodels` `Matplotlib`
