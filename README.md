@@ -1,0 +1,36 @@
+## Hi, I'm Akshit Malik
+
+**Analytics Engineer** in Atlanta, GA. I build the data models, pipelines and CI/CD that turn messy operational data into metrics people can trust.
+
+At Georgia State University I run production Oracle → OneLake ingestion on Microsoft Fabric, designed the 12-fact, 8-dimension constellation schema beneath it, and ship daily Git-based CI/CD for 12+ Power BI semantic models that serve 5,000+ users. That work is internal. The repositories here are personal projects built in the open.
+
+### Featured project
+
+**[ClaimExtract](https://github.com/malikakshit24-web/claimextract)**: a document AI API that extracts, validates and routes healthcare claim data from PDFs and scans.
+`Python` `FastAPI` `Pydantic` `PostgreSQL` `Docker` `Claude vision` `GitHub Actions`
+
+| On 100 noisy synthetic scans | OCR + rules | Vision model |
+|---|---|---|
+| Documents extracted exactly | 2% | **98%** |
+| Documents sent to human review | 96% | **25%** |
+| Cost per document | $0 | $0.025 |
+
+### Currently building
+
+**ClaimLedger**: a double-entry ledger for healthcare claim payments that recreates messy real-world remittance data on purpose, then proves every discrepancy is caught. It uses FastAPI, PostgreSQL, property-based tests and reconciliation against bank deposits.
+
+### Toolkit
+
+- **SQL & modeling:** Oracle SQL, PL/SQL, MySQL, MongoDB · star schema and fact constellation design · SCD · window functions
+- **Lakehouse & pipelines:** Microsoft Fabric (OneLake, Direct Lake, Data Factory) · Databricks · Delta Lake · dbt · medallion architecture · ETL/ELT
+- **Semantic layer & BI:** Power BI semantic models · DAX · Power Query (M) · RLS/RBAC · Power BI REST API
+- **Python & engineering:** pandas · NumPy · scikit-learn · FastAPI · Pydantic · Docker · REST APIs · LLM APIs and evaluation sets
+- **Delivery & quality:** Git-based CI/CD across Dev/QA/Prod · automated regression testing · freshness SLAs · reconciliation · column-level lineage
+
+### Background
+
+5+ years across Georgia State University, the University of Maryland and Cognizant · M.S. Information Systems, University of Maryland · Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/akshitmalik/) · malikakshit24@gmail.com
