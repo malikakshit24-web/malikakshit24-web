@@ -1,6 +1,6 @@
 ## Hi, I'm Akshit Malik
 
-I build the data models, pipelines and CI/CD that turn messy operational data into metrics people can trust. **Analytics Engineer** in Atlanta, GA.
+I build the data models, pipelines and CI/CD that turn messy operational data into metrics people can trust. **Data & Analytics Engineer** in Atlanta, GA.
 
 I run production Oracle → OneLake ingestion on Microsoft Fabric, designed the 12-fact, 8-dimension constellation schema beneath it, and ship daily Git-based CI/CD for 12+ Power BI semantic models that serve 5,000+ users at Georgia State University. That work is internal. The repositories here are personal projects built in the open.
 
