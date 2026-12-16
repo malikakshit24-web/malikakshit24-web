@@ -33,6 +33,19 @@ I run production Oracle → OneLake ingestion on Microsoft Fabric, designed the 
 
 **ClaimLedger**: a double-entry ledger for healthcare claim payments that recreates messy real-world remittance data on purpose, then proves every discrepancy is caught. It uses FastAPI, PostgreSQL, property-based tests and reconciliation against bank deposits.
 
+### What I've delivered at work
+
+5+ years in data engineering and BI. Highlights:
+
+- **Cut a nightly warehouse batch from ~4 hours to 1.5** by tuning stored procedures, packages and query plans, which brought it inside the morning refresh window.
+- **Ship daily Git-based CI/CD** for 12+ shared semantic models and 40+ reports used by 5,000+ people, across Dev, QA and Prod.
+- **Built an LLM-powered data observability service** (Python, Azure OpenAI) that checks executive reports against freshness SLAs and alerts the data team.
+- **Automated release regression testing across 100+ reports** with a Python framework that checks published numbers against their source queries before promotion.
+- **Cut processing latency 20%** for an application serving 1,000+ users by refactoring its MySQL schemas and stored procedures.
+- **Resolved 350+ data and API incidents** in Oracle-backed Java services, including regulated clinical-trial platforms for a pharmaceutical client.
+
+M.S. Information Systems · Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+
 ### Toolkit
 
 - **SQL & modeling:** Oracle SQL, PL/SQL, MySQL, MongoDB · star schema and fact constellation design · SCD · window functions
@@ -40,10 +53,6 @@ I run production Oracle → OneLake ingestion on Microsoft Fabric, designed the 
 - **Semantic layer & BI:** Power BI semantic models · DAX · Power Query (M) · RLS/RBAC · Power BI REST API
 - **Python & engineering:** pandas · NumPy · scikit-learn · FastAPI · Pydantic · Docker · REST APIs · LLM APIs and evaluation sets
 - **Delivery & quality:** Git-based CI/CD across Dev/QA/Prod · automated regression testing · freshness SLAs · reconciliation · column-level lineage
-
-### Background
-
-5+ years across Georgia State University, the University of Maryland and Cognizant · M.S. Information Systems, University of Maryland · Microsoft Certified: Power BI Data Analyst Associate (PL-300)
 
 ### Contact
 
