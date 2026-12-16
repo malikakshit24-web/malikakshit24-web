@@ -4,7 +4,12 @@
 
 At Georgia State University I run production Oracle → OneLake ingestion on Microsoft Fabric, designed the 12-fact, 8-dimension constellation schema beneath it, and ship daily Git-based CI/CD for 12+ Power BI semantic models that serve 5,000+ users. That work is internal. The repositories here are personal projects built in the open.
 
-### Featured project
+### Featured projects
+
+**[Revenue & Operations Lakehouse](https://github.com/malikakshit24-web/revenue-ops-lakehouse)**: a Bronze/Silver/Gold lakehouse in dbt that turns 1,067,371 raw retail transactions into a tested star schema and KPI tables. Profiling found overlapping source files and 11,812 duplicate rows; every cleaning rule is tested, and every Gold number reconciles to the layer below.
+`dbt` `Databricks` `Delta Lake` `DuckDB` `SQL` `GitHub Actions`
+
+**14 models · 51 data tests · a failing test skips everything downstream**
 
 **[ClaimExtract](https://github.com/malikakshit24-web/claimextract)**: a document AI API that extracts, validates and routes healthcare claim data from PDFs and scans.
 `Python` `FastAPI` `Pydantic` `PostgreSQL` `Docker` `Claude vision` `GitHub Actions`
